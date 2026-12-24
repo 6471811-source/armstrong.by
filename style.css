@@ -143,7 +143,7 @@ footer{background:#0c0d0e;color:#fff;display:grid;grid-template-columns:repeat(4
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 .doc{max-width:760px;padding:24px var(--pad) 64px;margin:0 auto}.doc h1{font-size:clamp(30px,5vw,48px);padding:20px 0}.doc h2{font-size:20px;margin:24px 0 6px}
 
-/* кромки, профиль, медицинская страница */
+
 .tl{background:var(--hot);padding:14px;display:flex;flex-direction:column;gap:10px}.tl b{font-size:clamp(20px,2.3vw,38px);line-height:1;letter-spacing:-.03em;font-weight:700}.tl svg{width:34px;height:34px;margin-top:auto}@media(hover:hover){.tl:hover{background:#fff}}
 .ed>span{display:block;font-size:14px;color:var(--mut);margin-bottom:6px}p.ed{font-weight:500}.detail .chips{grid-column:auto;padding:0}
 .edges{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}.edges button{padding:var(--pad);text-align:left;border-left:1px solid var(--line);display:grid;gap:2px;align-content:start}.edges button:first-child{border:0}
@@ -180,14 +180,21 @@ footer{background:#0c0d0e;color:#fff;display:grid;grid-template-columns:repeat(4
 }
 figcaption,.d3 span,.tag{max-width:calc(100% - 24px);border-radius:18px}.cmp dt{flex:0 0 38%}
 .rr .cap{font-size:14px;opacity:.75}
-/* цвета RAL */
+
 .prof figure .tint,.prof figure .shade{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.prof figure .shade{object-fit:cover}
 .tint{background:var(--prof);-webkit-mask:url(img/grid-mask.webp) center/cover no-repeat;mask:url(img/grid-mask.webp) center/cover no-repeat;transition:background-color .35s}
 .swset{flex-wrap:wrap}.ral-l{flex:0 0 100%;font-size:14px;margin-top:6px}.ral-n{background:var(--ral);color:var(--ral-t);font-size:12px;font-weight:700;padding:0;display:grid;place-items:center}
 .ral{background:var(--ral);color:var(--ral-t);display:flex;flex-direction:column;transition:background-color .35s}.cols .ral>button{background:none;color:inherit;border:0;flex:1;width:100%}.ral-d{display:flex;flex-wrap:wrap;gap:8px;padding:0 var(--pad) 14px}.cols .ral-d .sw{min-height:0;width:36px;height:36px;padding:0;border:2px solid #fff;border-radius:50%;box-shadow:0 0 0 1px #141618;background:var(--c)}.cols .ral-d .sw::after{display:none}.ral-d .sw[aria-pressed=true]{outline-color:currentColor}
 .vzoom [aria-pressed=true]{background:var(--ink);color:#fff}
 @media(min-width:1001px){.ctrl .swset{gap:6px}.ctrl .sw{width:34px;height:34px}}
-/* на телефоне фото остаётся на экране, пока листают цвета */
+
 @media(max-width:760px){.prof figure{position:sticky;top:58px;height:250px;z-index:2;align-self:start}}
 .cols .ral>button::after{display:none}
 @media(min-width:1001px){.bar .swset{flex-wrap:nowrap;gap:6px}.bar .sw{flex:1 1 0;min-width:0;max-width:34px;height:auto;aspect-ratio:1;padding:0}}
+
+.lamps{display:grid;grid-template-columns:1fr 1fr}.lamps article{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;min-width:0}.lamps article+article{border-left:1px solid var(--line)}
+.lv{grid-column:1/-1;position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--prof);border-bottom:1px solid var(--line);transition:background .3s}.lv>div{position:absolute;left:50%;top:50%;width:156%;transform:translate(-50%,-50%);display:grid;grid-template-columns:repeat(3,1fr);gap:2%}.lv i,.lv img{aspect-ratio:1;height:auto}.lv i{background:url(img/t-bajkal.jpg) center/cover;filter:brightness(.84)}
+.lt{padding:var(--pad);display:flex;flex-direction:column;gap:14px;align-items:flex-start}.lt h3{font-size:clamp(30px,3.4vw,56px);line-height:.95;letter-spacing:-.04em}.lt .pill{margin-top:auto}
+.only{grid-column:1/-1;padding:clamp(40px,9vw,140px) var(--pad);display:grid;gap:24px;justify-items:start}.only h3{font-size:clamp(28px,4vw,60px);line-height:1;letter-spacing:-.03em;max-width:18ch}
+@media(max-width:1000px){.lamps{grid-template-columns:1fr}.lamps article+article{border-left:0;border-top:1px solid var(--line)}}
+@media(max-width:480px){.lamps article{grid-template-columns:1fr}.lamps .d2{padding-top:0}.lt .pill{width:100%}}

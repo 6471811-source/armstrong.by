@@ -1,7 +1,6 @@
-// Контакты сайта. Меняйте здесь: кнопки мессенджеров и почты обновятся сами.
 export const CONFIG = {
-  phone: '+375447527073',          // Viber и Telegram открываются по этому номеру
-  telegram: '',                    // имя в Telegram без @, например 'armstrong_by'. Пусто: откроется чат по номеру
+  phone: '+375447527073',
+  telegram: '',
   email: '7527073@armstrong.by',
-  showExamples: true               // false: убрать примеры из каталога и оставить только ваши объекты
+  showExamples: true
 };

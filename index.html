@@ -23,7 +23,7 @@
 <header class="top">
   <a class="logo" href="#main" aria-label="Armstrong.by, к началу"><svg aria-hidden="true"><use href="#logo"/></svg><span>rmstrong.BY</span></a>
   <nav id="nav" aria-label="Разделы">
-    <a href="#plity">Плиты</a><a href="#konfigurator">3D и расчёт</a><a href="#kromki">Кромки</a><a href="#profil">Профиль</a><a href="medical.html">Для клиник</a><a href="#objekty">Объекты</a><a href="#montazh">Монтаж</a><a href="#dostavka">Доставка</a>
+    <a href="#plity">Плиты</a><a href="#konfigurator">3D и расчёт</a><a href="#kromki">Кромки</a><a href="#profil">Профиль</a><a href="#svet">Свет</a><a href="medical.html">Для клиник</a><a href="#objekty">Объекты</a><a href="#montazh">Монтаж</a><a href="#dostavka">Доставка</a>
   </nav>
   <div class="top-r"><a class="tel" href="tel:+375447527073">+375 (44) 752-70-73</a><a class="pill hot" href="#zayavka">Получить предложение</a>
   <button class="burger" type="button" aria-expanded="false" aria-controls="nav">Меню</button></div>
@@ -70,6 +70,7 @@
       <fieldset><legend>Цвет профиля</legend><div class="swset" data-colors="full"></div><p class="hint" id="colName"></p></fieldset>
       <label>Опуск от перекрытия, мм<input name="drop" type="number" inputmode="numeric" min="120" max="3000" step="10" value="300"></label>
       <label class="check"><input type="checkbox" name="light" checked><span id="lightTxt">Светильники 600×600</span></label>
+      <fieldset id="lampSet"><legend>Рассеиватель светильника</legend><div class="seg"><label><input type="radio" name="lamp" value="opal" checked><span>OPAL</span></label><label><input type="radio" name="lamp" value="prizma"><span>PRIZMA</span></label></div><p class="hint" id="lampHint"></p></fieldset>
     </form>
   </div>
   <div class="spec"><div class="spec-h"><h3 id="specT"></h3><p id="specS"></p><button class="pill" type="button" id="copy">Скопировать расчёт</button></div><table><caption class="vh">Комплект материалов</caption><thead><tr><th>Что нужно</th><th>Количество</th></tr></thead><tbody id="spec"></tbody></table></div>
@@ -105,6 +106,11 @@
     <article><svg viewBox="0 0 200 150" aria-hidden="true"><path class="s" d="M70 24v84h84M70 24h5v79h79v5"/><path class="d" d="M54 24h-10M54 108h-10M49 24v84M70 122v10M154 122v10M70 127h84"/><text x="112" y="144">19</text><text x="42" y="70" class="r">19</text></svg><h3>Пристенный уголок</h3><p>Длина 3000 мм. Крепится по периметру, на него ложатся крайние плиты.</p></article>
     <article><svg viewBox="0 0 200 150" aria-hidden="true"><path class="s" d="M60 14h80M100 14v44M84 58h32v26H84zM100 84v34a9 9 0 1 0 9 9"/><path class="d" d="M92 58l16 26M92 71l16 13"/></svg><h3>Подвес и крепёж</h3><p>Европодвес или тяги с пружиной, анкер с полукольцом, дюбель-гвоздь 6×40.</p></article>
   </div>
+</section>
+
+<section id="svet">
+  <div class="bar"><h2>Светильники</h2><p>Светодиодные, 600×600. Встают в ячейку вместо плиты. Отличаются тем, как выглядит включённая панель.</p><div class="end"><a class="pill" href="#zayavka">Узнать цену</a></div></div>
+  <div class="lamps" id="lamps"></div>
 </section>
 
 <section id="objekty">

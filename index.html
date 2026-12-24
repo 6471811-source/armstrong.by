@@ -80,10 +80,19 @@
   <div class="bar"><h2>Кромки</h2><p>Кромка — это форма края плиты. От неё зависит, какой нужен профиль и будет ли потолок плоским или рельефным.</p><div class="end"></div></div>
   <div class="edges" id="edges" role="group" aria-label="Кромка плиты"></div>
   <div class="edge">
-    <div class="edge-v" id="edge3d"><div class="vload" id="eload">Загружаем 3D</div><span class="tip">Узел снизу. Передний край срезан, чтобы было видно кромку. Модель можно крутить</span><div class="swset" role="group" aria-label="Цвет профиля"></div></div>
+    <div class="edge-v" id="edge3d"><div class="vload" id="eload">Загружаем 3D</div><div class="vtabs" id="eView" role="group" aria-label="Какой узел показать"><button type="button" data-w="0" aria-pressed="true">Между плитами</button><button type="button" data-w="1" aria-pressed="false">У стены</button></div><span class="tip" id="eTip"></span><div class="swset" role="group" aria-label="Цвет профиля"></div></div>
     <div class="edge-t" id="edgeT" aria-live="polite"></div>
   </div>
   <p class="note">Размеры ступеньки показаны по чертежу плиты Retail 14 мм. У Dune толщина 15 мм, вид тот же.</p>
+  <div class="pll" id="pll">
+    <div class="pll-t"><h3>Как подойти к&nbsp;стене: уголок&nbsp;PLL</h3><p>У обычного уголка одна полка, у PLL две на разной высоте. Каркас ложится на верхнюю, подрезанная плита на нижнюю. Ступенька у стены получается такой же, как между плитами.</p>
+      <fieldset id="pllSeg"><legend>Кромка плиты</legend><div class="seg"><label><input type="radio" name="pll" value="T24"><span>Tegular 24</span></label><label><input type="radio" name="pll" value="T15"><span>Tegular 15</span></label></div></fieldset>
+      <ol class="pll-l"><li>Верхняя полка держит профиль</li><li>Нижняя полка держит плиту</li><li>Срез плиты спрятан за ступенью</li></ol>
+      <div class="btns"><button class="pill hot" type="button" id="pllGo">Показать, как завести плиту</button><button class="pill" type="button" id="pll3d">Посмотреть в 3D</button></div></div>
+    <div class="pll-v" id="pllV"></div>
+    <ol class="pll-s" id="pllS"></ol>
+  </div>
+  <p class="note">Под полкой профиля у самой стены остаётся небольшой просвет, его закрывают заглушкой. Первую плиту примерьте до того, как резать весь ряд.</p>
 </section>
 
 <section id="profil">
@@ -124,12 +133,19 @@
 </section>
 
 <section id="dostavka">
-  <div class="bar"><h2>Доставка</h2><p>По Минску и всей Беларуси или самовывоз со склада.</p><div class="end"></div></div>
+  <div class="bar"><h2>Доставка</h2><p>В любой город Беларуси за 1–3 дня или самовывоз со склада.</p><div class="end"></div></div>
+  <div class="ride" id="ride">
+    <div class="r-s on"><div class="r-strip"><img src="img/road.webp" width="1672" height="941" loading="lazy" alt=""><img src="img/road.webp" width="1672" height="941" loading="lazy" alt="Улица перед объектом"></div><div class="r-van"><i></i><img src="img/van.webp" width="1754" height="733" loading="lazy" alt="Жёлтый микроавтобус с логотипом Armstrong.BY едет на объект"><img class="rim" src="img/van-rim.webp" width="136" height="136" alt=""><img class="rim b" src="img/van-rim.webp" width="136" height="136" alt=""></div></div>
+    <div class="r-s"><img src="img/unload.webp" width="1672" height="941" loading="lazy" alt="Из микроавтобуса Armstrong.BY выгружают коробки с плитами и профиль"></div>
+    <div class="r-s"><img class="top" src="img/install.webp" width="1448" height="1086" loading="lazy" alt="Два монтажника укладывают плиту в подвесной потолок"></div>
+    <span class="r-tag">Визуализация</span><button class="pill" type="button" id="rPlay">Смотреть</button>
+  </div>
+  <div class="r-steps" id="rSteps" role="group" aria-label="Этапы доставки"><button type="button" data-i="0"><b>В пути</b><span>1–3 дня по Беларуси</span></button><button type="button" data-i="1"><b>На объекте</b><span>Плиты, профиль и крепёж одной поставкой</span></button><button type="button" data-i="2"><b>Монтаж</b><span>Потолок собирают опытные монтажники</span></button></div>
   <div class="deliv">
+    <article><h3>Доставка</h3><p>В любой город Беларуси: Минск, Брест, Витебск, Гомель, Гродно, Могилёв и другие. Срок 1–3 дня.</p></article>
     <article><h3>Самовывоз</h3><p>Со склада в Минске. Перед выездом позвоните, чтобы заказ был собран.</p></article>
-    <article><h3>По Беларуси</h3><p>Минск, Брест, Витебск, Гомель, Гродно, Могилёв и другие города. В течение суток после согласования заказа.</p></article>
-    <article><h3>Замер и расчёт</h3><p>Приедем на объект, снимем размеры и бесплатно посчитаем комплект.</p></article>
-    <article><h3>Монтаж</h3><p>Соберём потолок под ключ в любом регионе. Стоимость считаем вместе с материалами.</p></article>
+    <article><h3>Расчёт и 3D</h3><p>Пришлите свои замеры или план. По ним бесплатно рассчитаем комплект, сделаем 3D-модель потолка и раскладку плит.</p></article>
+    <article><h3>Монтаж</h3><p>Рекомендуем профессиональных монтажников с большим опытом работы. Поможем подобрать под ваш объект и сроки.</p></article>
   </div>
 </section>
 
